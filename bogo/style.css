@@ -1,0 +1,161 @@
+  body {
+      font-family: "Arial, sans-serif";
+      background: "#f6f6f6";
+      display: "flex";
+      justify-content: "center";
+      padding: "40px";
+  }
+
+  .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+
+  .card {
+      background: #fff;
+      width: 360px;
+      padding: 30px 60px;
+      border: 1px solid #ddd;
+  }
+
+  .title {
+      text-align: center;
+      color: #FF6B82;
+      font-weight: bold;
+      margin-bottom: 20px;
+  }
+
+  .option {
+      border: 2px solid #ddd;
+      padding: 20px 10px;
+      margin-bottom: 20px;
+      cursor: pointer;
+      position: relative;
+  }
+
+  .option.active {
+      border-color: #FF6B82;
+      background: #fff5f8;
+  }
+
+  .badge {
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      background: #FF6B82;
+      color: #fff;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 4px;
+  }
+
+  .option-div {
+      display: flex;
+      justify-content: flex-start;
+
+  }
+
+  .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+
+  .discount {
+      background: #FF6B82;
+      color: white;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-left: 6px;
+  }
+
+  .old {
+      text-decoration: line-through;
+      color: #999;
+      font-size: 12px;
+  }
+
+  select {
+      padding: 4px;
+      margin-top: 6px;
+      width: 100%;
+  }
+
+  .hidden {
+      display: none;
+  }
+
+  .footer {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 15px;
+      font-size: 14px;
+  }
+
+  .free {
+      color: #FF6B82;
+      font-size: 14px;
+      font-weight: 500;
+  }
+
+  .btn {
+      margin-top: 15px;
+      width: 100%;
+      padding: 12px;
+      background: #FF6B82;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+  }
+
+  .radio {
+      width: 18px;
+      height: 18px;
+  }
+
+  .options {
+      margin-top: 16px;
+      margin-left: 25px;
+  }
+
+  .option .options {
+  display: none;
+}
+
+/* Show dropdown only when option is active */
+.option.active .options {
+  display: block;
+}
+
+  .labels {
+      gap: 40px;
+      display: flex;
+      justify-content: flex-start;
+      font-size: 12px;
+      margin-bottom: 6px;
+      color: #555;
+  }
+
+  label {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+  }
+
+  .option-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+      align-items: center;
+  }
+
+  select {
+      width: 65px;
+      height: 25px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+  }
